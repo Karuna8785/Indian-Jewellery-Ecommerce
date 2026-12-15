@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F2E2CE"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" rx="18" fill="url(#bg)"/>
+  <rect x="14" y="14" width="372" height="272" rx="14" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-opacity="0.55"/>
+  
+        <path d="M90,95 Q200,235 310,95" fill="none" stroke="#D4AF37" stroke-width="10" stroke-linecap="round"/>
+        <path d="M110,105 Q200,210 290,105" fill="none" stroke="#5C0A1E" stroke-width="4" stroke-dasharray="6 6"/>
+        <circle cx="200" cy="182" r="24" fill="#D4AF37" stroke="#5C0A1E" stroke-width="3"/>
+        <circle cx="200" cy="182" r="10" fill="#5C0A1E"/>
+        <circle cx="152" cy="158" r="11" fill="#D4AF37" stroke="#5C0A1E" stroke-width="2"/>
+        <circle cx="248" cy="158" r="11" fill="#D4AF37" stroke="#5C0A1E" stroke-width="2"/>
+        <circle cx="200" cy="222" r="8" fill="#FFFDF9" stroke="#D4AF37" stroke-width="2"/>
+        <circle cx="182" cy="214" r="6" fill="#FFFDF9" stroke="#D4AF37" stroke-width="2"/>
+        <circle cx="218" cy="214" r="6" fill="#FFFDF9" stroke="#D4AF37" stroke-width="2"/>
+        
+  <text x="200" y="262" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#5C0A1E">Rani Aarya Kundan</text>
+</svg>
