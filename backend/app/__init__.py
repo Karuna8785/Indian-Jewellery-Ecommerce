@@ -1,0 +1,1 @@
+"""JewelKart FastAPI backend package."""
